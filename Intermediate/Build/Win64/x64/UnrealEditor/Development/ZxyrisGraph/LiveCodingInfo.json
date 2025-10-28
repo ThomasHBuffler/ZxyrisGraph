@@ -1,0 +1,25 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.ZxyrisGraph.cpp.obj": [
+			"ZxyrisBlueprintUtilities.gen.cpp.obj",
+			"ZxyrisContextContainer.gen.cpp.obj",
+			"ZxyrisGraph.init.gen.cpp.obj",
+			"ZxyrisGraphAsset.gen.cpp.obj",
+			"ZxyrisGraphNode.gen.cpp.obj",
+			"ZxyrisGraphSettings.gen.cpp.obj",
+			"ZxyrisNodePin.gen.cpp.obj",
+			"ZxyrisNodePinID.gen.cpp.obj",
+			"ZxyrisPinFragment.gen.cpp.obj",
+			"ZxyrisBlueprintUtilities.cpp.obj",
+			"ZxyrisContextContainer.cpp.obj",
+			"ZxyrisGraphAsset.cpp.obj",
+			"ZxyrisGraphNode.cpp.obj",
+			"ZxyrisNodePin.cpp.obj",
+			"ZxyrisNodePinID.cpp.obj",
+			"ZxyrisPinFragment.cpp.obj",
+			"ZxyrisGraph.cpp.obj",
+			"ZxyrisGraphSettings.cpp.obj"
+		]
+	}
+}
